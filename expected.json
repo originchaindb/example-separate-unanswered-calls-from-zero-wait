@@ -1,0 +1,13 @@
+[
+  [
+    {
+      "attempts": 4,
+      "answered": 3
+    }
+  ],
+  [
+    {
+      "mean_wait": 30.0
+    }
+  ]
+]

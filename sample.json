@@ -1,0 +1,18 @@
+[
+  {
+    "id": "A",
+    "wait_sec": 0
+  },
+  {
+    "id": "B",
+    "wait_sec": 30
+  },
+  {
+    "id": "C",
+    "wait_sec": null
+  },
+  {
+    "id": "D",
+    "wait_sec": 60
+  }
+]
