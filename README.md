@@ -1,6 +1,6 @@
 # Separate unanswered calls from zero wait
 
-**Call centre analytics** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3910) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#separate-unanswered-calls-from-zero-wait)
+**Call centre analytics** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3910)
 
 **Does a missed call count as instant service?** A call centre measures how long answered calls waited. A blank field means the call was never answered. Zero means somebody picked up immediately.
 
